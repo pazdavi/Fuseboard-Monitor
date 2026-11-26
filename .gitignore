@@ -1,0 +1,18 @@
+# STM32 build outputs
+build/
+Debug/
+Release/
+
+# Compiled firmware files
+*.elf
+*.hex
+*.bin
+*.map
+
+# Python
+__pycache__/
+.venv/
+
+# Operating system
+.DS_Store
+Thumbs.db
